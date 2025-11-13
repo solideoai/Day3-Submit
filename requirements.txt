@@ -1,0 +1,20 @@
+# Python 패키지 의존성
+# 설치: pip install -r requirements.txt
+
+# 암호화 (과제 6)
+cryptography>=41.0.0
+
+# JSON/CSV 처리 (과제 3, 8, 9)
+pandas>=2.0.0
+
+# HTML 생성 (과제 9)
+jinja2>=3.1.0
+
+# 데이터 검증 (과제 8)
+jsonschema>=4.0.0
+
+# 차트 생성 (과제 9 - 선택사항)
+matplotlib>=3.7.0
+
+# 날짜/시간 처리
+python-dateutil>=2.8.0

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2024년 3분기 정부 디지털 서비스 현황</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Malgun Gothic', '맑은 고딕', 'Apple SD Gothic Neo', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header .meta {
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+
+        .summary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+
+        .summary h2 {
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .summary-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        .summary-item .label {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+
+        .summary-item .value {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #2c3e50;
+            border-left: 4px solid #3498db;
+            padding-left: 12px;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        th {
+            background: #34495e;
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: #f8f9fa;
+        }
+
+        .bar-chart {
+            margin: 20px 0;
+        }
+
+        .bar-item {
+            margin-bottom: 15px;
+        }
+
+        .bar-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .bar-bg {
+            background: #ecf0f1;
+            height: 30px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            background: linear-gradient(90deg, #3498db, #2980b9);
+            height: 100%;
+            display: flex;
+            align-items: center;
+            padding-left: 10px;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+            transition: width 0.3s ease;
+        }
+
+        .issues-list, .steps-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .issues-list li, .steps-list li {
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            border-radius: 4px;
+        }
+
+        .steps-list li {
+            background: #d1ecf1;
+            border-left-color: #17a2b8;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ecf0f1;
+            color: #7f8c8d;
+            font-size: 12px;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>2024년 3분기 정부 디지털 서비스 현황</h1>
+            <div class="meta">작성일: 2024-11-15</div>
+        </div>
+
+        <div class="summary">
+            <h2>📊 요약</h2>
+            <div class="summary-grid">
+                
+                <div class="summary-item">
+                    <div class="label">전체 서비스</div>
+                    <div class="value">156개</div>
+                </div>
+        
+                <div class="summary-item">
+                    <div class="label">신규 서비스</div>
+                    <div class="value">12개</div>
+                </div>
+        
+                <div class="summary-item">
+                    <div class="label">개선 서비스</div>
+                    <div class="value">34개</div>
+                </div>
+        
+                <div class="summary-item">
+                    <div class="label">사용자 만족도</div>
+                    <div class="value">4.2점</div>
+                </div>
+        
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📈 부서별 현황</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>부서명</th>
+                        <th>서비스 수</th>
+                        <th>사용자 수</th>
+                        <th>만족도</th>
+                        <th>예산 집행률 (%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>행정안전부</td>
+                        <td>23개</td>
+                        <td>1,250,000명</td>
+                        <td>⭐ 4.3</td>
+                        <td>87.5%</td>
+                    </tr>
+        
+                    <tr>
+                        <td>과학기술정보통신부</td>
+                        <td>18개</td>
+                        <td>890,000명</td>
+                        <td>⭐ 4.5</td>
+                        <td>92.3%</td>
+                    </tr>
+        
+                    <tr>
+                        <td>보건복지부</td>
+                        <td>31개</td>
+                        <td>3,450,000명</td>
+                        <td>⭐ 3.9</td>
+                        <td>78.4%</td>
+                    </tr>
+        
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>📊 월별 통계</h2>
+            <div class="bar-chart">
+                
+                <div class="bar-item">
+                    <div class="bar-label">
+                        <span>7월</span>
+                        <span>사용자: 4,500,000명 | 서비스: 144개</span>
+                    </div>
+                    <div class="bar-bg">
+                        <div class="bar-fill" style="width: 88.23529411764706%">
+                            88.2%
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="bar-item">
+                    <div class="bar-label">
+                        <span>8월</span>
+                        <span>사용자: 4,750,000명 | 서비스: 148개</span>
+                    </div>
+                    <div class="bar-bg">
+                        <div class="bar-fill" style="width: 93.13725490196079%">
+                            93.1%
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="bar-item">
+                    <div class="bar-label">
+                        <span>9월</span>
+                        <span>사용자: 5,100,000명 | 서비스: 156개</span>
+                    </div>
+                    <div class="bar-bg">
+                        <div class="bar-fill" style="width: 100.0%">
+                            100.0%
+                        </div>
+                    </div>
+                </div>
+        
+            </div>
+        </div>
+
+        
+        <div class="section">
+            <h2>⚠️ 주요 이슈</h2>
+            <ul class="issues-list">
+                <li>서버 과부하 3건 발생</li><li>보안 업데이트 필요</li><li>모바일 최적화 개선 요구</li>
+            </ul>
+        </div>
+    
+
+        
+        <div class="section">
+            <h2>🎯 향후 계획</h2>
+            <ul class="steps-list">
+                <li>클라우드 인프라 확장</li><li>AI 챗봇 서비스 도입</li><li>사용자 인증 시스템 개선</li>
+            </ul>
+        </div>
+    
+
+        <div class="footer">
+            <p>본 보고서는 자동으로 생성되었습니다.</p>
+            <p>© 2024 정부 디지털 서비스 관리 시스템</p>
+        </div>
+    </div>
+</body>
+</html>
